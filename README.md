@@ -235,6 +235,7 @@ Table of Contents
 * Bug Hunts
 * [Mob testing](http://www.slideshare.net/maaretp/mob-testing)
 * [Testing dojo](http://www.methodsandtools.com/archive/archive.php?id=114)
+* [Manual test design techniques (QA-ace ISTQB glossary)](https://qa-ace.com/en/glossary)
 
 ## Visual testing
 
