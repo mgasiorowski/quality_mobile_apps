@@ -452,7 +452,7 @@ Table of Contents
 * [Appachhi](https://appachhi.com/) :moneybag:
 * [AppSpector](https://appspector.com/) :moneybag:
 * [Perfetto](https://perfetto.dev/)
-* [LogBrew](https://logbrew.co/)
+* [LogBrew](https://logbrew.co/) :moneybag:
 * [Bugfender](https://bugfender.com/) :moneybag:
 * [Shake](https://www.shakebugs.com/) :moneybag:
 * [Smartlook](https://www.smartlook.com/) :moneybag:
