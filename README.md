@@ -491,6 +491,7 @@ Table of Contents
 * [Applause](https://www.applause.com) :moneybag:
 * [Testarmy](http://testarmy.com/) :moneybag:
 * [crowdsourcedtesting](https://crowdsourcedtesting.com/) :moneybag:
+* [TestFi](https://www.testfi.app/) :moneybag:
 * [Comparing 11 Mobile Beta Testing Tools](https://dzone.com/articles/comparing-11-mobile-beta-testing-tools)
 
 ## Stats
