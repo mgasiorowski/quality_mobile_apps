@@ -681,6 +681,7 @@ Table of Contents
 * [Appium](http://appium.io/)
     * [Appium Studio](https://experitest.com/appium-studio/)
 * [Maestro: Maestro is the simplest and most effective mobile UI testing framework](https://maestro.mobile.dev/)
+* [9lives](https://github.com/Quality-Max/9lives-runner) - Share Playwright Test assertions across Chromium, Android and iOS Simulator without Appium. Native drivers are experimental.
 
 ### Helpers
 
